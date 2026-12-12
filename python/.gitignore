@@ -1,0 +1,4 @@
+src/ress_ammonia_safety_portfolios/supplement.zip
+build/
+dist/
+*.egg-info/

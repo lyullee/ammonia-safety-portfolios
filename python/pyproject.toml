@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ress-ammonia-safety-portfolios"
+version = "1.1.0"
+description = "Versioned public results and supplementary material for the RESS ammonia supply study"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "CC-BY-4.0"
+license-files = ["LICENSE.txt"]
+
+[project.urls]
+"Dataset DOI" = "https://doi.org/10.5281/zenodo.25114459"
+Repository = "https://github.com/lyullee/ress-ammonia-safety-portfolios"
+"Data release" = "https://github.com/lyullee/ress-ammonia-safety-portfolios/releases/tag/v1.1.0"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+ress_ammonia_safety_portfolios = ["supplement.zip"]

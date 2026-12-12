@@ -7,3 +7,5 @@ Supplementary methods and study outputs for *Risk-target coverage and the cost o
 - [Version 1.0.0](https://github.com/lyullee/ress-ammonia-safety-portfolios/releases/tag/v1.0.0) identifies the earlier aggregate KRW results.
 
 The authors' original study material is distributed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). External sources retain their own terms.
+
+[Version DOI on Zenodo](https://doi.org/10.5281/zenodo.25114459) identifies the equivalent archived data release.

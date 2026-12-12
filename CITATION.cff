@@ -3,6 +3,7 @@ message: "Please cite this versioned supplementary dataset."
 title: "Risk-target coverage and the cost of standardizing safety portfolios across ammonia supply scales: supplementary material and results"
 type: dataset
 version: "1.1.0"
+doi: "10.5281/zenodo.25114459"
 date-released: 2026-12-12
 license: CC-BY-4.0
 repository-code: "https://github.com/lyullee/ress-ammonia-safety-portfolios"

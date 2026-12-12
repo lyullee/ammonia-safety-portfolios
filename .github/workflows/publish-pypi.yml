@@ -1,0 +1,34 @@
+name: Publish public supplement to PyPI
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main' && github.repository == 'lyullee/ress-ammonia-safety-portfolios'
+    runs-on: ubuntu-24.04
+    environment: pypi
+    permissions:
+      contents: read
+      id-token: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+      - name: Verify the versioned public archive and build
+        env:
+          ZIP_URL: 'https://github.com/lyullee/ress-ammonia-safety-portfolios/releases/download/v1.1.0/RESS_ammonia_safety_portfolios_supplement_v1.1.0.zip'
+          ZIP_SHA256: 'ca74b8a8d3ad23bfc295729bd7337e38fab58fa363c21ef7c72d0cb91caa552d'
+        run: |
+          set -eu
+          download=python/src/ress_ammonia_safety_portfolios/supplement.zip
+          curl --fail --show-error --silent --location "$ZIP_URL" --output "$download"
+          printf '%s  %s\n' "$ZIP_SHA256" "$download" | sha256sum --check
+          python3 -m venv .release-venv
+          .release-venv/bin/python -m pip install build twine
+          .release-venv/bin/python -m build --outdir dist python
+          .release-venv/bin/python -m twine check dist/*
+          .release-venv/bin/python -m pip install --no-deps dist/*.whl
+          .release-venv/bin/python -c "from ress_ammonia_safety_portfolios import files, read_table; assert len(files()) == 75; assert len(read_table('tables/figure_3d_route_coverage.csv')) == 3"
+      - name: Upload approved public package
+        uses: pypa/gh-action-pypi-publish@7245906fb61fa33a13554f9d5fb856fe61758086
+        with:
+          attestations: true
