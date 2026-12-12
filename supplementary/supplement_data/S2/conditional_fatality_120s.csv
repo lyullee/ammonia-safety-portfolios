@@ -1,0 +1,13 @@
+﻿scale,receptor_m,scope,actual_condenser_distances_m,n,p_fatality_120s_min,p_fatality_120s_max
+low,25,source_offset_equals_receptor_label,25,24,3.038593489357166e-17,5.1988047302452475e-09
+low,25,archived_layout_offsets,75;165;235,72,1.7448816447005032e-61,3.550127128382755e-22
+low,50,source_offset_equals_receptor_label,50,24,1.2589975039983012e-25,3.436008139373909e-17
+low,50,archived_layout_offsets,100;190;260,72,2.5805814108306703e-64,1.4746484398785778e-26
+intermediate,25,source_offset_equals_receptor_label,25,24,1.625353533298548e-16,6.03927271558261e-09
+intermediate,25,archived_layout_offsets,75;165;235,72,5.450484182444229e-60,2.1011721658499117e-21
+intermediate,50,source_offset_equals_receptor_label,50,24,1.1568993527130508e-24,1.544352447821826e-15
+intermediate,50,archived_layout_offsets,100;190;260,72,8.888328317552217e-63,1.1658454492961235e-25
+high,25,source_offset_equals_receptor_label,25,24,2.2796722482226097e-08,6.625032570987528e-06
+high,25,archived_layout_offsets,235,24,1.2171129050630442e-38,2.410924897453263e-16
+high,50,source_offset_equals_receptor_label,50,24,5.754651038581998e-13,1.2103442379269774e-07
+high,50,archived_layout_offsets,260,24,4.637043338656187e-41,2.7399349576949497e-17

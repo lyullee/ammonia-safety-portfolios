@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "Please cite this versioned supplementary dataset."
+title: "Risk-target coverage and the cost of standardizing safety portfolios across ammonia supply scales: supplementary material and results"
+type: dataset
+version: "1.1.0"
+date-released: 2026-12-12
+license: CC-BY-4.0
+repository-code: "https://github.com/lyullee/ress-ammonia-safety-portfolios"
+url: "https://github.com/lyullee/ress-ammonia-safety-portfolios/releases/tag/v1.1.0"
+authors:
+  - family-names: Lee
+    given-names: Ugwiyeon
+    orcid: "https://orcid.org/0009-0008-8976-5363"
+  - family-names: Kim
+    given-names: Jinseo
+    orcid: "https://orcid.org/0009-0000-2132-6112"
+  - family-names: Kim
+    given-names: Hakrae
+    orcid: "https://orcid.org/0009-0002-5048-3568"
+  - family-names: Kim
+    given-names: Ye Won
+    orcid: "https://orcid.org/0009-0004-0184-7980"
+  - family-names: Oh
+    given-names: JeongSeok
+    orcid: "https://orcid.org/0000-0002-5262-1269"

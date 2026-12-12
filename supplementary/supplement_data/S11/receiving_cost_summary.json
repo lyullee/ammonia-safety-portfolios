@@ -1,0 +1,169 @@
+{
+  "annual_added_visits": 666.6666666666666,
+  "discounted_added_visits": 9060.21756331179,
+  "years": 20,
+  "real_discount": 0.04,
+  "operating_hours": 8000,
+  "exchange_krw_per_usd": 1383.15,
+  "local_reference_wage_krw_per_hour": 10320,
+  "local_reference_wage_source": "https://moel.go.kr/news/enews/report/enewsView.do?bbs_id=12&news_seq=18144",
+  "marginal_anhydrous_ammonia_haulage_quote_available": false,
+  "summary": [
+    {
+      "catalogue_size": 1,
+      "paired": 264,
+      "additional_40_only": 144,
+      "mean_38_usd": 66107.41844323822,
+      "mean_40_usd": 66107.41844323822,
+      "threshold_usd_per_visit": {
+        "min": 0.0,
+        "p25": 0.0,
+        "median": 0.0,
+        "mean": 0.0,
+        "p75": 0.0,
+        "max": 0.0
+      },
+      "preference_at_zero_added_cost": {
+        "prefer_40": 0,
+        "same": 264,
+        "prefer_38": 0
+      },
+      "preference_after_illustrative_wage": {
+        "prefer_40": 0,
+        "same": 0,
+        "prefer_38": 264
+      },
+      "preference_at_cost": {
+        "1": {
+          "prefer_40": 0,
+          "same": 0,
+          "prefer_38": 264
+        },
+        "2": {
+          "prefer_40": 0,
+          "same": 0,
+          "prefer_38": 264
+        },
+        "3": {
+          "prefer_40": 0,
+          "same": 0,
+          "prefer_38": 264
+        },
+        "5": {
+          "prefer_40": 0,
+          "same": 0,
+          "prefer_38": 264
+        },
+        "10": {
+          "prefer_40": 0,
+          "same": 0,
+          "prefer_38": 264
+        }
+      }
+    },
+    {
+      "catalogue_size": 3,
+      "paired": 264,
+      "additional_40_only": 144,
+      "mean_38_usd": 42879.52335627706,
+      "mean_40_usd": 29813.185663716387,
+      "threshold_usd_per_visit": {
+        "min": 0.0,
+        "p25": 0.0,
+        "median": 1.8829890350561755,
+        "mean": 1.4421659967053286,
+        "p75": 2.344961472581288,
+        "max": 4.227950507637465
+      },
+      "preference_at_zero_added_cost": {
+        "prefer_40": 134,
+        "same": 130,
+        "prefer_38": 0
+      },
+      "preference_after_illustrative_wage": {
+        "prefer_40": 132,
+        "same": 0,
+        "prefer_38": 132
+      },
+      "preference_at_cost": {
+        "1": {
+          "prefer_40": 134,
+          "same": 0,
+          "prefer_38": 130
+        },
+        "2": {
+          "prefer_40": 119,
+          "same": 0,
+          "prefer_38": 145
+        },
+        "3": {
+          "prefer_40": 39,
+          "same": 0,
+          "prefer_38": 225
+        },
+        "5": {
+          "prefer_40": 0,
+          "same": 0,
+          "prefer_38": 264
+        },
+        "10": {
+          "prefer_40": 0,
+          "same": 0,
+          "prefer_38": 264
+        }
+      }
+    },
+    {
+      "catalogue_size": 7,
+      "paired": 264,
+      "additional_40_only": 144,
+      "mean_38_usd": 37685.30789435586,
+      "mean_40_usd": 23912.962536492447,
+      "threshold_usd_per_visit": {
+        "min": 0.0,
+        "p25": 0.0,
+        "median": 1.546981315021055,
+        "mean": 1.520089916342936,
+        "p75": 2.344961472581288,
+        "max": 5.025930665197697
+      },
+      "preference_at_zero_added_cost": {
+        "prefer_40": 194,
+        "same": 70,
+        "prefer_38": 0
+      },
+      "preference_after_illustrative_wage": {
+        "prefer_40": 79,
+        "same": 0,
+        "prefer_38": 185
+      },
+      "preference_at_cost": {
+        "1": {
+          "prefer_40": 141,
+          "same": 0,
+          "prefer_38": 123
+        },
+        "2": {
+          "prefer_40": 79,
+          "same": 0,
+          "prefer_38": 185
+        },
+        "3": {
+          "prefer_40": 51,
+          "same": 0,
+          "prefer_38": 213
+        },
+        "5": {
+          "prefer_40": 4,
+          "same": 0,
+          "prefer_38": 260
+        },
+        "10": {
+          "prefer_40": 0,
+          "same": 0,
+          "prefer_38": 264
+        }
+      }
+    }
+  ]
+}

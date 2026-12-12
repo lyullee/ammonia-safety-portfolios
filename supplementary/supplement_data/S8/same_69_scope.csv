@@ -1,0 +1,4 @@
+﻿stock_case,q,matched_conditions,reference_conditions,reference_retained,overall_eligible
+training_38,0.001,11232,69,69,69
+31_min,0.0005,11232,69,69,210
+33_min,0.0003,11232,69,69,84

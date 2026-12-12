@@ -1,0 +1,12 @@
+reference_q,improved_q,attainable,retained_of_original_264,newly_attainable_vs_original_264,frozen_1_covered,frozen_3_covered,frozen_common_coverage,frozen_1_mean_on_common_kusd,frozen_3_mean_on_common_kusd,optimized_1_covered,optimized_3_covered,optimized_common_coverage,optimized_1_mean_on_common_kusd,optimized_3_mean_on_common_kusd,both_optimized_cover_full_attainable,optimized_cost_saving_pct_on_full_attainable,case_specific_mean_kusd,optimized_1_packages,optimized_3_packages
+0.0,0.0,4110,264,3846,4110,4110,4110,66.5958193880537,34.0728892603265,4110,4110,4110,56.1586791371864,19.7232140446527,True,64.8794908504309,10.2669482220151,direct+first_cutoff_5s+inlet_5pct_at_2p5s+outlet+stock_control,direct+first_cutoff_5s+outlet; direct+first_cutoff_5s+inlet_5pct_at_2p5s+outlet+stock_control; capture+direct+first_cutoff_5s
+0.0001,5e-05,1542,264,1278,1542,1542,1542,66.3215748326213,38.8304954008581,1542,1542,1542,66.3215748326213,36.9120655311048,True,44.34380422319372,28.8156944118502,direct+first_cutoff_5s+inlet_5pct_at_2p5s+outlet+reliability+stock_control,direct+first_cutoff_5s+outlet+reliability; direct+first_cutoff_5s+inlet_5pct_at_2p5s+outlet+reliability+stock_control; capture+direct+first_cutoff_5s+reliability
+0.0002,0.0001,264,264,0,264,264,264,66.1074184432382,42.8795233562771,264,264,264,66.1074184432382,42.8795233562771,True,35.13659379530199,36.1185476785241,direct+first_cutoff_5s+inlet_5pct_at_2p5s+outlet+reliability+stock_control,direct+first_cutoff_5s+inlet_5pct_at_2p5s+outlet+reliability; direct+first_cutoff_5s+inlet_5pct_at_2p5s+outlet+reliability+stock_control; capture+cool50+direct+first_cutoff_5s+reliability
+0.0003,0.00015,0,0,0,0,0,0,,,0,0,0,,,False,,,,
+0.0004,0.0002,0,0,0,0,0,0,,,0,0,0,,,False,,,,
+0.0005,0.00025,0,0,0,0,0,0,,,0,0,0,,,False,,,,
+0.0006,0.0003,0,0,0,0,0,0,,,0,0,0,,,False,,,,
+0.0008,0.0004,0,0,0,0,0,0,,,0,0,0,,,False,,,,
+0.001,0.0005,0,0,0,0,0,0,,,0,0,0,,,False,,,,
+0.003,0.0015,0,0,0,0,0,0,,,0,0,0,,,False,,,,
+0.01,0.005,0,0,0,0,0,0,,,0,0,0,,,False,,,,

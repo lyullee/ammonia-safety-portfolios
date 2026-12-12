@@ -1,0 +1,21 @@
+bank,K,covered,mean_kusd,case_specific_minimum_kusd,within_5pct,selected_portfolios
+fixed_low,1,1212,17.667014089568795,9.888695026446467,False,feed_limit+reliability
+fixed_low,2,1212,10.508723160161354,9.888695026446467,False,reliability; feed_limit+reliability
+fixed_low,3,1212,9.888695026446467,9.888695026446467,True,base; reliability; feed_limit+reliability
+fixed_mid,1,900,10.437140250867282,10.437140250867282,True,reliability
+fixed_high,1,396,70.43291321308179,43.4211336675444,False,first_cutoff_5s+inlet_5pct_at_2p5s+outlet+reliability+stock_control
+fixed_high,2,396,54.18181866018664,43.4211336675444,False,first_cutoff_5s+inlet_5pct_at_2p5s+outlet+reliability+stock_control; capture+cool50+first_cutoff_5s+reliability
+fixed_high,3,396,49.02935959474764,43.4211336675444,False,first_cutoff_5s+outlet+reliability; first_cutoff_5s+inlet_5pct_at_2p5s+outlet+reliability+stock_control; capture+cool50+first_cutoff_5s+reliability
+fixed_high,4,396,47.31317742091444,43.4211336675444,False,first_cutoff_5s+outlet+reliability; first_cutoff_5s+inlet_5pct_at_2p5s+outlet+reliability+stock_control; capture+first_cutoff_5s+reliability; capture+cool50+first_cutoff_5s+reliability
+fixed_high,5,396,45.75584550086235,43.4211336675444,False,first_cutoff_5s+outlet+reliability; first_cutoff_5s+inlet_5pct_at_2p5s+outlet+reliability+stock_control; capture+first_cutoff_5s+reliability; capture+cool50+first_cutoff_5s+reliability; capture+cool50+first_cutoff_5s+inlet_5pct_at_2p5s+reliability+stock_control
+fixed_high,6,396,45.06509568762949,43.4211336675444,True,first_cutoff_5s+outlet+reliability; first_cutoff_5s+inlet_5pct_at_2p5s+outlet+reliability; first_cutoff_5s+inlet_5pct_at_2p5s+outlet+reliability+stock_control; capture+first_cutoff_5s+reliability; capture+cool50+first_cutoff_5s+reliability; capture+cool50+first_cutoff_5s+inlet_5pct_at_2p5s+reliability+stock_control
+matched_low,1,144,12.462991628760735,12.462991628760735,True,reliability
+matched_mid,1,96,16.205618000930542,16.156788878998714,True,hx1+reliability
+matched_mid,2,96,16.156788878998714,16.156788878998714,True,reliability; hx1+reliability
+matched_high,1,264,66.10741844323823,36.1185476785241,False,direct+first_cutoff_5s+inlet_5pct_at_2p5s+outlet+reliability+stock_control
+matched_high,2,264,48.69553142227917,36.1185476785241,False,direct+first_cutoff_5s+inlet_5pct_at_2p5s+outlet+reliability+stock_control; capture+cool50+direct+first_cutoff_5s+reliability
+matched_high,3,264,42.87952335627706,36.1185476785241,False,direct+first_cutoff_5s+inlet_5pct_at_2p5s+outlet+reliability; direct+first_cutoff_5s+inlet_5pct_at_2p5s+outlet+reliability+stock_control; capture+cool50+direct+first_cutoff_5s+reliability
+matched_high,4,264,40.96251135359105,36.1185476785241,False,direct+first_cutoff_5s+inlet_5pct_at_2p5s+outlet+reliability; direct+first_cutoff_5s+inlet_5pct_at_2p5s+outlet+reliability+stock_control; capture+direct+first_cutoff_5s+reliability; capture+cool50+direct+first_cutoff_5s+reliability
+matched_high,5,264,39.319358208431616,36.1185476785241,False,direct+first_cutoff_5s+outlet+reliability; direct+first_cutoff_5s+inlet_5pct_at_2p5s+outlet+reliability; direct+first_cutoff_5s+inlet_5pct_at_2p5s+outlet+reliability+stock_control; capture+direct+first_cutoff_5s+reliability; capture+cool50+direct+first_cutoff_5s+reliability
+matched_high,6,264,38.310631851125144,36.1185476785241,False,direct+first_cutoff_5s+outlet+reliability; direct+first_cutoff_5s+inlet_5pct_at_2p5s+outlet+reliability; direct+first_cutoff_5s+inlet_5pct_at_2p5s+outlet+reliability+stock_control; capture+direct+first_cutoff_5s+reliability; capture+cool50+direct+first_cutoff_5s+reliability; capture+cool50+direct+first_cutoff_5s+inlet_5pct_at_2p5s+reliability+stock_control
+matched_high,7,264,37.685307894355866,36.1185476785241,True,direct+first_cutoff_5s+outlet+reliability; direct+first_cutoff_5s+inlet_5pct_at_2p5s+outlet+reliability; direct+first_cutoff_5s+inlet_5pct_at_2p5s+outlet+reliability+stock_control; capture+direct+first_cutoff_5s+reliability; capture+cool50+direct+first_cutoff_5s+reliability; capture+cool50+direct+first_cutoff_5s+inlet_5pct_at_2p5s+reliability; capture+cool50+direct+first_cutoff_5s+inlet_5pct_at_2p5s+reliability+stock_control
