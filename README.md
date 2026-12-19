@@ -1,5 +1,9 @@
 # Ammonia safety portfolios
 
+The current manuscript reproduction package is available in the [v1.2.0 release](https://github.com/lyullee/ress-ammonia-safety-portfolios/releases/tag/v1.2.0) and in the [reproduction directory](reproduction/v1.2.0/). It includes the derived inputs and verification for high-flow attainment, catalogue costs and the held-out checks.
+
+## Earlier releases
+
 Supplementary methods and study outputs for *Risk-target coverage and the cost of standardizing safety portfolios across ammonia supply scales*.
 
 - [Version 1.1.0 release](https://github.com/lyullee/ress-ammonia-safety-portfolios/releases/tag/v1.1.0) contains the supplementary PDF, aggregate tables and result figures.

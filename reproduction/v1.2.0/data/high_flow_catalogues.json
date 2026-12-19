@@ -1,0 +1,19 @@
+{
+  "1": [
+    "direct+first_cutoff_5s+inlet_5pct_at_2p5s+outlet+reliability+stock_control"
+  ],
+  "3": [
+    "direct+first_cutoff_5s+inlet_5pct_at_2p5s+outlet+reliability",
+    "direct+first_cutoff_5s+inlet_5pct_at_2p5s+outlet+reliability+stock_control",
+    "capture+cool50+direct+first_cutoff_5s+reliability"
+  ],
+  "7": [
+    "direct+first_cutoff_5s+outlet+reliability",
+    "direct+first_cutoff_5s+inlet_5pct_at_2p5s+outlet+reliability",
+    "direct+first_cutoff_5s+inlet_5pct_at_2p5s+outlet+reliability+stock_control",
+    "capture+direct+first_cutoff_5s+reliability",
+    "capture+cool50+direct+first_cutoff_5s+reliability",
+    "capture+cool50+direct+first_cutoff_5s+inlet_5pct_at_2p5s+reliability",
+    "capture+cool50+direct+first_cutoff_5s+inlet_5pct_at_2p5s+reliability+stock_control"
+  ]
+}
